@@ -1,4 +1,4 @@
-# Chatstat clone — React + TypeScript + Tailwind source project
+# Chatstat Clone — React + TypeScript + Tailwind
 
 Pixel-perfect 1:1 clone of <https://chatstat-v1.webflow.io/> as a standalone,
 runnable source project: **React 18 + TypeScript + Tailwind CSS 3 + Vite**.
@@ -6,15 +6,18 @@ All 49 pages (plus the reference 404) are inside the app, every page body is a
 true JSX component styled with Tailwind utilities, and the design, copy,
 images and animations match the reference.
 
-> This zip is the **source code**. It is not the single compiled HTML file
-> that the space download/export produces — unzip it, install, and run it
-> like any normal Vite project (below).
+> **Note:** This is an educational clone built to practise pixel-perfect
+> front-end development. It is not affiliated with or endorsed by Chatstat.
+> The Chatstat name, logo, copy and imagery belong to their respective
+> owners.
 
 ## Run it
 
 Requires Node.js 18+ (developed/verified on Node 24).
 
 ```sh
+git clone https://github.com/Noman53/Chatstat.git
+cd Chatstat
 npm install
 npm run dev        # dev server → http://localhost:5173
 ```
@@ -60,7 +63,7 @@ chatstat/
 ├── tailwind.config.js          # design tokens
 ├── postcss.config.js
 ├── public/
-│   └── assets/                 # 166 self-hosted files: images, icons, logos,
+│   └── assets/                 # 168 self-hosted files: images, icons, logos,
 │                               # favicon, swiper-bundle.min.js, lenis.min.js
 └── src/
     ├── main.tsx                # entry point (+ stylesheet imports, in order)
@@ -145,5 +148,5 @@ Any other route renders the reference 404 page (`src/components/NotFound.tsx`).
 - **External links** (sign-in/up, health check, app stores, socials) point
   to the real external destinations, exactly like the reference. No page
   links back to `chatstat-v1.webflow.io`.
-- `node_modules/` and `dist/` are intentionally not in this zip —
+- `node_modules/` and `dist/` are intentionally not committed —
   `npm install` recreates them.
