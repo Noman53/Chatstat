@@ -1,4 +1,31 @@
+# dependencies
 node_modules
+
+# build output
 dist
+.vite
+
+# local env / logs / caches
+.env
+.env.*
+!.env.example
+*.log
+.npm-cache
+%USERPROFILE%/
+
+# OS / editor
 .DS_Store
+Thumbs.db
 *.local
+
+
+
+
+
+
+
+
+
+
+
+
