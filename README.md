@@ -6,6 +6,8 @@ All 49 pages (plus the reference 404) are inside the app, every page body is a
 true JSX component styled with Tailwind utilities, and the design, copy,
 images and animations match the reference.
 
+**Live demo:** https://chatstat-mu.vercel.app
+
 > **Note:** This is an educational clone built to practise pixel-perfect
 > front-end development. It is not affiliated with or endorsed by Chatstat.
 > The Chatstat name, logo, copy and imagery belong to their respective
