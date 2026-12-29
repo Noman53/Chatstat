@@ -1,0 +1,44 @@
+/* Tailwind CSS: design tokens in tailwind.config.js, utilities in the
+   JSX components. Preflight is off (tailwind.config.js) because page
+   elements carry their exact reference styles as utilities; the base
+   layer below is only the document-level defaults utilities cannot
+   target (html/body) plus the reference colour variables. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --white: white;
+    --black: black;
+    --logo-green: #29d169;
+    --brand-green: #66ce74;
+    --dark-green: #2b4030;
+    --transparent: transparent;
+    --dark-blue: #0c3261;
+    --light-green: #e8fadf;
+    --bright-yellow: #fada4a;
+    --brand-blue: #2d96ff;
+    --neutral-gray: #f3f3f3;
+    --light-blue: #e1f0f4;
+    --dark-gray: #aaa;
+  }
+  html {
+    @apply h-full;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    font-family: sans-serif;
+  }
+  body {
+    @apply m-0 min-h-full bg-white text-[14px] leading-[20px] text-[#333];
+    font-family: Arial, sans-serif;
+  }
+  *,
+  *::before,
+  *::after {
+    @apply box-border;
+  }
+  [hidden] {
+    display: none;
+  }
+}
